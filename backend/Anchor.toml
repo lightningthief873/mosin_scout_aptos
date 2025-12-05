@@ -1,0 +1,55 @@
+[toolchain]
+anchor_version = "0.30.0"
+features = []
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+scout = "Scout11111111111111111111111111111111111111"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+
+[test]
+startup_wait = 10000
+
+[test.validator.clone]
+geyser_plugin_config = ""
+
+[test.validator.account]
+[test.validator.account."*"]
+[test.validator.account."*"."*"]
+
+[test.validator.clone.account]
+[test.validator.clone.account."*"]
+[test.validator.clone.account."*"."*"]
+
+[test.genesis]
+[test.genesis."*"]
+
+[test.validator]
+url = ""
+
+[test.validator.clone]
+geyser_plugin_config = ""
+
+[test.validator.account]
+[test.validator.account."*"]
+[test.validator.account."*"."*"]
+
+[test.validator.clone.account]
+[test.validator.clone.account."*"]
+[test.validator.clone.account."*"."*"]
+
+[test.genesis]
+[test.genesis."*"]
+
